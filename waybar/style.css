@@ -1,0 +1,93 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "SF Pro Text", sans-serif;
+    font-size: 16px;
+    min-height: 0;
+}
+
+window#waybar {
+    background:transparent;
+    color: #ebdbb2;
+ }
+
+tooltip {
+  background: rgba(43, 48, 59, 0.5);
+  border: 1px solid rgba(100, 114, 125, 0.5);
+}
+tooltip label {
+  color: white;
+}
+
+#workspaces button {
+    padding: 6px 18px;
+    margin: 5px;
+    border-radius: 30px;
+    background:#83a598;
+    color: #121212;
+}
+
+
+#workspaces button.active {
+    background: #fe8019;
+    transition: all 0.3s ease-in-out;
+  
+}
+#workspaces button:hover {
+    background: #d65d0e;
+} 
+#battery {
+    padding: 5px 15px;
+    margin: 5px;
+    border-radius: 100px;
+    background-color: #b8bb26;
+    color: #121212;
+}
+#pulseaudio {
+    padding: 5px 15px;
+    margin: 5px;
+    border-radius: 100px;
+    background-color: #FE8019;
+    color: #121212;
+}
+#network {
+    padding: 5px 15px;
+    margin: 5px;
+    border-radius: 100px;
+    background-color: #D79922;
+    color: #121212;
+}
+#backlight {
+    padding: 5px 15px;
+    margin: 5px;
+    border-radius: 100px;
+    background-color: #D3859b;
+    color: #121212;
+}
+#temperature {
+    padding: 5px 15px;
+    margin: 5px;
+    border-radius: 100px;
+    background-color: #458587;
+    color: #121212;
+}
+#clock {
+    padding: 5px 15px;
+    margin: 5px;
+    border-radius: 100px;
+    background-color: #8ec07c;
+    color: #121212;  
+}
+
+
+#battery.charging {
+  color: #83a598;
+  background-color: #282828; 
+}
+#battery.critical {
+    background-color: #3c3836; 
+    color: #cc241D;
+}
+
+
+
